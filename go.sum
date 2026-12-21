@@ -28,8 +28,8 @@ go.unistack.org/micro-proto/v5 v5.0.0 h1:Yevk99TesH2yRyP1SDjBG168O0ClbF8wVwf6wg6
 go.unistack.org/micro-proto/v5 v5.0.0/go.mod h1:ahv2Utfobns8qFFQJ6ES8hfRwejXQ/B0twX56wkoEno=
 go.unistack.org/micro/v5 v5.0.4 h1:ZX9W7ssAfIB4D/VPKAwwh8g1wxTjXb6MvPi1fEAGb7I=
 go.unistack.org/micro/v5 v5.0.4/go.mod h1:mTxr4Ha+toMNGovbz8NCwAfV539+2wtgwFmvXwxa1sY=
-golang.org/x/text v0.21.0 h1:zyQAAkrwaneQ066sspRyJaG9VNi/YJ1NfzcGB3hZ/qo=
-golang.org/x/text v0.21.0/go.mod h1:4IBbMaMmOPCJ8SecivzSH54+73PCFmPWxNTLm+vZkEQ=
+golang.org/x/text v0.45.0 h1:cld7bVBlRl50y3P0xk8sJHwwJGrV9w1Nl2dBJV9SHvs=
+golang.org/x/text v0.45.0/go.mod h1:HyjXI45nxFL2/k49Jgo8aVuS9htpab6JRFtRaNntmaU=
 google.golang.org/protobuf v1.36.11 h1:fV6ZwhNocDyBLK0dj+fg8ektcVegBBuEolpbTQyBNVE=
 google.golang.org/protobuf v1.36.11/go.mod h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco=
 gopkg.in/yaml.v3 v3.0.1 h1:fxVm/GzAzEWqLHuvctI91KS9hhNmmWOoWu0XTYJS7CA=
